@@ -1,206 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Anik Kumar - Software Engineer">
-  <rect x="1" y="1" width="1198" height="378" rx="18" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Anik Kumar. I build reliable backend systems and LLM features. See the project links and statistics below for a text version of this dashboard.">
+  <rect x="1" y="1" width="1198" height="598" rx="18" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
   <rect x="1" y="1" width="1198" height="10" rx="5" fill="#1a7f37"/>
-  <text x="64" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#1a7f37">$ whoami</text>
-  <text x="62" y="158" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-1" fill="#1f2328">Anik Kumar</text>
-  <text x="64" y="202" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#0969da">Software Engineer · Backend &amp; Full-Stack</text>
-  <text x="64" y="242" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#59636e">Java / Spring Boot · Node.js · TypeScript · LLM Systems</text>
-  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1f2328">
-    <rect x="64" y="278" width="196" height="42" rx="21" fill="#eaeef2" stroke="#d0d7de"/>
-    <text x="162" y="306" text-anchor="middle">IIIT Ranchi ’27</text>
-    <rect x="276" y="278" width="196" height="42" rx="21" fill="#eaeef2" stroke="#d0d7de"/>
-    <text x="374" y="306" text-anchor="middle">2× SWE Intern</text>
-    <rect x="488" y="278" width="216" height="42" rx="21" fill="#eaeef2" stroke="#d0d7de"/>
-    <text x="596" y="306" text-anchor="middle">LeetCode Knight</text>
-  </g>
-  <rect x="726" y="64" width="410" height="150" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
-  <circle cx="752" cy="92" r="7" fill="#ff5f57"/><circle cx="778" cy="92" r="7" fill="#febc2e"/><circle cx="804" cy="92" r="7" fill="#28c840"/>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">
-    <text x="752" y="134" fill="#59636e">const anik = {</text>
-    <text x="780" y="162" fill="#1f2328">builds: <tspan fill="#1a7f37">"reliable APIs + LLMs"</tspan>,</text>
-    <text x="780" y="190" fill="#1f2328">openTo: <tspan fill="#0969da">"SDE intern roles"</tspan></text>
-    <text x="752" y="214" fill="#59636e">};</text>
-  </g>
-  <rect x="742" y="238" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="742" y="254" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="742" y="270" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="742" y="286" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="742" y="302" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="742" y="318" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="742" y="334" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="758" y="238" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="758" y="254" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="758" y="270" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="758" y="286" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="758" y="302" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="758" y="318" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="758" y="334" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="774" y="238" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="774" y="254" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="774" y="270" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="774" y="286" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="774" y="302" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="774" y="318" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="774" y="334" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="790" y="238" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="790" y="254" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="790" y="270" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="790" y="286" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="790" y="302" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="790" y="318" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="790" y="334" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="806" y="238" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="806" y="254" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="806" y="270" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="806" y="286" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="806" y="302" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="806" y="318" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="806" y="334" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="822" y="238" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="822" y="254" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="822" y="270" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="822" y="286" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="822" y="302" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="822" y="318" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="822" y="334" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="838" y="238" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="838" y="254" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="838" y="270" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="838" y="286" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="838" y="302" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="838" y="318" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="838" y="334" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="854" y="238" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="854" y="254" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="854" y="270" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="854" y="286" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="854" y="302" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="854" y="318" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="854" y="334" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="870" y="238" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="870" y="254" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="870" y="270" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="870" y="286" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="870" y="302" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="870" y="318" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="870" y="334" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="886" y="238" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="886" y="254" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="886" y="270" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="886" y="286" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="886" y="302" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="886" y="318" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="886" y="334" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="902" y="238" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="902" y="254" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="902" y="270" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="902" y="286" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="902" y="302" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="902" y="318" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="902" y="334" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="918" y="238" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="918" y="254" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="918" y="270" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="918" y="286" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="918" y="302" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="918" y="318" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="918" y="334" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="934" y="238" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="934" y="254" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="934" y="270" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="934" y="286" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="934" y="302" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="934" y="318" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="934" y="334" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="950" y="238" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="950" y="254" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="950" y="270" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="950" y="286" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="950" y="302" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="950" y="318" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="950" y="334" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="966" y="238" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="966" y="254" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="966" y="270" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="966" y="286" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="966" y="302" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="966" y="318" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="966" y="334" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="982" y="238" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="982" y="254" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="982" y="270" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="982" y="286" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="982" y="302" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="982" y="318" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="982" y="334" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="998" y="238" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="998" y="254" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="998" y="270" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="998" y="286" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="998" y="302" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="998" y="318" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="998" y="334" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1014" y="238" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1014" y="254" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="1014" y="270" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1014" y="286" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="1014" y="302" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1014" y="318" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1014" y="334" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1030" y="238" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1030" y="254" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="1030" y="270" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="1030" y="286" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="1030" y="302" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1030" y="318" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1030" y="334" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="1046" y="238" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="1046" y="254" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1046" y="270" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1046" y="286" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1046" y="302" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="1046" y="318" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="1046" y="334" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1062" y="238" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1062" y="254" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1062" y="270" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1062" y="286" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="1062" y="302" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1062" y="318" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1062" y="334" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1078" y="238" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1078" y="254" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1078" y="270" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1078" y="286" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="1078" y="302" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1078" y="318" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1078" y="334" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1094" y="238" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1094" y="254" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1094" y="270" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1094" y="286" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1094" y="302" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1094" y="318" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1094" y="334" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1110" y="238" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1110" y="254" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1110" y="270" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="1110" y="286" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="1110" y="302" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1110" y="318" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1110" y="334" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1126" y="238" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1126" y="254" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1126" y="270" width="12" height="12" rx="3" fill="#216e39"/>
-  <rect x="1126" y="286" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1126" y="302" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1126" y="318" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="1126" y="334" width="12" height="12" rx="3" fill="#30a14e"/>
-  <rect x="1142" y="238" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1142" y="254" width="12" height="12" rx="3" fill="#ebedf0"/>
-  <rect x="1142" y="270" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1142" y="286" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1142" y="302" width="12" height="12" rx="3" fill="#9be9a8"/>
-  <rect x="1142" y="318" width="12" height="12" rx="3" fill="#40c463"/>
-  <rect x="1142" y="334" width="12" height="12" rx="3" fill="#40c463"/>
+  <text x="64" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1" fill="#1f2328">Anik Kumar</text>
+  <text x="64" y="138" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#59636e">I build reliable backend systems and LLM features.</text>
+  <text x="1136" y="92" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" fill="#1a7f37">anik-ug</text>
+  <text x="1136" y="138" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#59636e">IIIT Ranchi ’27 · open to SDE intern roles</text>
+  
+  <rect x="64" y="196" width="248" height="104" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="88" y="248" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#1f2328">21</text>
+  <text x="88" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#59636e">public repositories</text>
+  <rect x="336" y="196" width="248" height="104" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="360" y="248" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#1f2328">650+</text>
+  <text x="360" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#59636e">DSA problems solved</text>
+  <rect x="608" y="196" width="248" height="104" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="632" y="248" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#1f2328">Top 5%</text>
+  <text x="632" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#59636e">LeetCode Knight</text>
+  <rect x="880" y="196" width="248" height="104" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="904" y="248" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#1f2328">2</text>
+  <text x="904" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#59636e">SWE internships</text>
+  <text x="64" y="348" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">Featured projects</text>
+  
+  <circle cx="88" cy="381" r="7" fill="#0969da"/>
+  <text x="112" y="388" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#0969da">AI-SEO-Rank-Tracker-FullStack</text>
+  <text x="1136" y="388" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#59636e">TypeScript · live on Vercel</text>
+  <circle cx="88" cy="429" r="7" fill="#bc4c00"/>
+  <text x="112" y="436" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#0969da">distributed-task-queue-system</text>
+  <text x="1136" y="436" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#59636e">Java · Spring Boot · RabbitMQ</text>
+  <circle cx="88" cy="477" r="7" fill="#8250df"/>
+  <text x="112" y="484" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#0969da">AI-support-agent</text>
+  <text x="1136" y="484" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#59636e">Python · RAG · evaluation-first</text>
+  <circle cx="88" cy="525" r="7" fill="#1a7f37"/>
+  <text x="112" y="532" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#0969da">township-app</text>
+  <text x="1136" y="532" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#59636e">Java · Spring Boot · PostgreSQL</text>
+  <line x1="64" y1="564" x2="1136" y2="564" stroke="#d0d7de"/>
 </svg>
