@@ -1,75 +1,23 @@
-<div align="center">
-
-# Anik Kumar
-
-**Software Engineer — Backend & Full-Stack · Java / Spring Boot · Node.js · LLM Systems**
+<p align="center">
+  <img src="assets/profile.svg#gh-light-mode-only" alt="Anik Kumar — Software Engineer" width="100%" />
+  <img src="assets/profile-dark.svg#gh-dark-mode-only" alt="Anik Kumar — Software Engineer" width="100%" />
+</p>
 
 [LinkedIn](https://www.linkedin.com/in/anik-kumar-ak1/) · [Email](mailto:anik.kumar.iiitr@gmail.com) · [Codolio](https://codolio.com/profile/lupin) · [Résumé](https://drive.google.com/file/d/1vtH9R9LC8cq1KcBy3f4uy-tvN2Sq797k/view?usp=sharing) · [Repositories](https://github.com/anik-ug?tab=repositories)
 
-</div>
+**Projects**
 
-Final-year B.Tech student at **IIIT Ranchi** (2027) with two software engineering internships. I build REST APIs, third-party integrations, and LLM-powered features with reliability built in — retries, dead-letter queues, idempotency, and automated tests.
+- [AI-SEO-Rank-Tracker-FullStack](https://github.com/anik-ug/AI-SEO-Rank-Tracker-FullStack) · [Live demo](https://ai-seo-rank-tracker-full-stack.vercel.app/) — SEO audits, keyword analysis, automated rank tracking, and Gemini-powered optimization insights. React 19, TypeScript, Express, MongoDB, JWT auth, scheduled checks.
+- [distributed-task-queue-system](https://github.com/anik-ug/distributed-task-queue-system) — Production-style async task queue with retries, dead-letter queues, idempotency, priority queues, and rate limiting. Java, Spring Boot, RabbitMQ, MySQL, Docker.
+- [AI-support-agent](https://github.com/anik-ug/AI-support-agent) — Evaluation-first RAG support agent over a 493 MB dataset: intent classification, embedding retrieval, grounded replies, and an `AUTO_HANDLE` vs `ESCALATE` guardrail with a golden test set. Python, scikit-learn, Sentence-Transformers, pytest.
+- [township-app](https://github.com/anik-ug/township-app) — Gated-community resident platform: helpdesk, billing, and committee workflows. Spring Boot (Java 17), JWT auth, PostgreSQL + Flyway, Vite frontend, Docker.
 
-Currently open to **SDE intern roles**. I can intern full-time during my final semester, start immediately, and relocate anywhere in India.
+I work with Java, Spring Boot, Node.js, TypeScript, Python, PostgreSQL, MySQL, MongoDB, RabbitMQ, React, and Docker, and build LLM features with the OpenAI/Gemini APIs, embeddings, and RAG — with reliability built in: retries, dead-letter queues, idempotency, and automated tests.
 
-## Selected work
+**Experience** · Software Engineer Intern at Maasi (Firebase → PostgreSQL migration, Node.js API re-engineering, face-recognition attendance, AWS EC2) and Sanvro (10+ Spring Boot REST APIs for Livconnect.ai, an AI healthcare platform deployed across institutions in India)
 
-- **[AI SEO Rank Tracker](https://github.com/anik-ug/AI-SEO-Rank-Tracker-FullStack)** · [Live demo](https://ai-seo-rank-tracker-full-stack.vercel.app/)
-  Full-stack SEO audit and rank-tracking platform — React 19 + TypeScript, Express, MongoDB, Gemini-powered insights, JWT auth, per-user analysis history, and scheduled rank checks via Node Cron.
+**Education** · B.Tech, Electronics & Communication Engineering, IIIT Ranchi (2023–2027)
 
-- **[Distributed Task Queue System](https://github.com/anik-ug/distributed-task-queue-system)**
-  Production-style asynchronous Producer–Worker system on RabbitMQ — Java, Spring Boot, MySQL, Docker Compose. Backoff retries, dead-letter queues, idempotency, priority queues, rate limiting, and horizontal worker scaling.
+**Problem solving** · LeetCode Knight (top 5% globally) · 650+ DSA problems across LeetCode and GeeksforGeeks · JEE Advanced qualified twice
 
-- **[AI Customer Support Agent](https://github.com/anik-ug/AI-support-agent)**
-  Evaluation-first RAG support agent over a 493 MB Twitter support dataset — conversation reconstruction, intent classification, embedding-based retrieval of past resolutions, and grounded LLM replies. A rule-based guardrail decides `AUTO_HANDLE` vs `ESCALATE` with an explicit reason, backed by a golden test set and pytest coverage.
-
-- **[Township App](https://github.com/anik-ug/township-app)**
-  Gated-community resident platform — Spring Boot (Java 17) REST API with JWT auth, PostgreSQL + Flyway migrations, and a Vite frontend covering helpdesk, billing, and committee workflows. Dockerized backend on Render, frontend on Vercel.
-
-## Experience
-
-**Software Engineer Intern — Maasi** *(formerly Urban Parents Club)* · Apr 2026 – Sep 2026
-Migrated core application data from Firebase to PostgreSQL and re-engineered the Node.js API and service layers on the new relational schema. Built a facial-recognition attendance workflow with securely stored face embeddings, geospatial indexing for location queries, and supported an AWS EC2 deployment of the Horilla HRMS.
-
-**Software Engineer Intern — Sanvro** · Jun 2025 – Aug 2025
-Engineered 10+ REST APIs across 3+ backend modules (Java, Spring Boot) for **Livconnect.ai**, an AI healthcare platform deployed across institutions in India — appointment booking, onboarding, post-visit reminders, and treatment tracking, with validation, authentication, and centralized exception handling.
-
-## Stack
-
-I work mainly with **Java, Spring Boot, Node.js, TypeScript, Python, PostgreSQL, MySQL, MongoDB, RabbitMQ, React, and Docker**, and build LLM features with the OpenAI/Gemini APIs, embeddings, and RAG.
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,ts,js,nodejs,express,react,python,postgres,mysql,mongodb,rabbitmq,docker,aws,git,linux" alt="Tech stack" />
-</div>
-
-## Problem solving
-
-- **LeetCode Knight** — top 5% of contestants globally
-- **650+ DSA problems** solved across LeetCode and GeeksforGeeks
-- Qualified JEE Advanced twice; top 5% nationwide in JEE Main
-
-## Currently exploring
-
-Microservices, system design (LLD + HLD), Kubernetes, and cloud architecture.
-
-<!--
-Optional: contribution snake. First add .github/workflows/snake.yml
-(provided alongside this README), run it once from the Actions tab,
-then delete this comment wrapper to enable the graph below.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anik-ug/anik-ug/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anik-ug/anik-ug/output/snake.svg" />
-    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/anik-ug/anik-ug/output/snake.svg" />
-  </picture>
-</div>
--->
-
-<div align="center">
-
-*First, solve the problem. Then, write the clean solution.*
-
-**Build · Learn · Debug · Repeat**
-
-</div>
+**Currently** · Exploring microservices, system design (LLD + HLD), Kubernetes, and cloud. Open to SDE intern roles — full-time in my final semester, immediate start, ready to relocate anywhere in India.
