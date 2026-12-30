@@ -1,36 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Anik Kumar. I build reliable backend systems and LLM features. See the project links and statistics below for a text version of this dashboard.">
-  <rect x="1" y="1" width="1198" height="598" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-  <rect x="1" y="1" width="1198" height="10" rx="5" fill="#3fb950"/>
-  <text x="64" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1" fill="#e6edf3">Anik Kumar</text>
-  <text x="64" y="138" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#8b949e">I build reliable backend systems and LLM features.</text>
-  <text x="1136" y="92" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" fill="#3fb950">anik-ug</text>
-  <text x="1136" y="138" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#8b949e">IIIT Ranchi ’27 · open to SDE intern roles</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1080" viewBox="0 0 1200 1080" role="img" aria-label="Anik Kumar. I build reliable backend systems and LLM features. See the project links and statistics below for a text version of this dashboard.">
+  <rect width="1200" height="1080" fill="#0d1117"/>
   
-  <rect x="64" y="196" width="248" height="104" rx="14" fill="#161b22" stroke="#30363d"/>
-  <text x="88" y="248" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#e6edf3">21</text>
-  <text x="88" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">public repositories</text>
-  <rect x="336" y="196" width="248" height="104" rx="14" fill="#161b22" stroke="#30363d"/>
-  <text x="360" y="248" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#e6edf3">650+</text>
-  <text x="360" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">DSA problems solved</text>
-  <rect x="608" y="196" width="248" height="104" rx="14" fill="#161b22" stroke="#30363d"/>
-  <text x="632" y="248" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#e6edf3">Top 5%</text>
-  <text x="632" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">LeetCode Knight</text>
-  <rect x="880" y="196" width="248" height="104" rx="14" fill="#161b22" stroke="#30363d"/>
-  <text x="904" y="248" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#e6edf3">2</text>
-  <text x="904" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">SWE internships</text>
-  <text x="64" y="348" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#e6edf3">Featured projects</text>
+  <rect x="0" y="0" width="1200" height="228" fill="#101c2e"/>
+  <polyline points="730,96.0 750,98.9 770,101.5 790,103.7 810,105.2 830,105.9 850,105.8 870,104.8 890,103.1 910,100.7 930,98.0 950,95.1 970,92.2 990,89.7 1010,87.7 1030,86.4 1050,86.0 1070,86.4 1090,87.6 1110,89.6 1130,92.1 1150,94.9 1170,97.9 1190,100.6" fill="none" stroke="#5b7fb8" stroke-width="1.6" opacity="0.95"/>
+  <polyline points="730,110.4 750,113.0 770,115.1 790,116.4 810,117.0 830,116.7 850,115.6 870,113.7 890,111.2 910,108.4 930,105.5 950,102.7 970,100.3 990,98.4 1010,97.3 1030,97.0 1050,97.6 1070,99.0 1090,101.0 1110,103.6 1130,106.5 1150,109.4 1170,112.1 1190,114.4" fill="none" stroke="#5b7fb8" stroke-width="1.6" opacity="0.88"/>
+  <polyline points="730,124.4 750,126.4 770,127.6 790,128.0 810,127.5 830,126.3 850,124.3 870,121.7 890,118.9 910,116.0 930,113.2 950,110.9 970,109.1 990,108.2 1010,108.1 1030,108.8 1050,110.3 1070,112.5 1090,115.1 1110,118.0 1130,120.9 1150,123.6 1170,125.8 1190,127.3" fill="none" stroke="#5b7fb8" stroke-width="1.6" opacity="0.81"/>
+  <polyline points="730,137.7 750,138.7 770,139.0 790,138.4 810,136.9 830,134.8 850,132.2 870,129.3 890,126.4 910,123.7 930,121.5 950,119.9 970,119.1 990,119.1 1010,120.0 1030,121.7 1050,124.0 1070,126.7 1090,129.6 1110,132.5 1130,135.0 1150,137.1 1170,138.4 1190,139.0" fill="none" stroke="#5b7fb8" stroke-width="1.6" opacity="0.74"/>
+  <polyline points="730,149.9 750,149.9 770,149.1 790,147.6 810,145.4 830,142.7 850,139.8 870,136.9 890,134.3 910,132.1 930,130.7 950,130.0 970,130.2 990,131.3 1010,133.1 1030,135.5 1050,138.2 1070,141.2 1090,144.0 1110,146.5 1130,148.4 1150,149.6 1170,150.0 1190,149.5" fill="none" stroke="#5b7fb8" stroke-width="1.6" opacity="0.67"/>
+  <polyline points="730,160.8 750,159.9 770,158.2 790,155.9 810,153.1 830,150.2 850,147.4 870,144.8 890,142.8 910,141.5 930,141.0 950,141.4 970,142.6 990,144.5 1010,147.0 1030,149.8 1050,152.7 1070,155.5 1090,157.9 1110,159.7 1130,160.8 1150,161.0 1170,160.3 1190,158.9" fill="none" stroke="#5b7fb8" stroke-width="1.6" opacity="0.60"/>
+  <polyline points="730,170.6 750,168.8 770,166.4 790,163.6 810,160.7 830,157.8 850,155.4 870,153.5 890,152.3 910,152.0 930,152.5 950,153.9 970,155.9 990,158.5 1010,161.3 1030,164.3 1050,167.0 1070,169.3 1090,171.0 1110,171.9 1130,171.9 1150,171.1 1170,169.5 1190,167.3" fill="none" stroke="#5b7fb8" stroke-width="1.6" opacity="0.53"/>
+  <polyline points="730,179.4 750,176.9 770,174.0 790,171.1 810,168.3 830,166.0 850,164.2 870,163.2 890,163.0 910,163.7 930,165.2 950,167.4 970,170.0 990,172.9 1010,175.8 1030,178.5 1050,180.7 1070,182.2 1090,182.9 1110,182.8 1130,181.9 1150,180.2 1170,177.8 1190,175.1" fill="none" stroke="#5b7fb8" stroke-width="1.6" opacity="0.46"/>
+  <polyline points="730,187.3 750,184.5 770,181.6 790,178.9 810,176.6 830,175.0 850,174.1 870,174.1 890,175.0 910,176.6 930,178.8 950,181.5 970,184.5 990,187.3 1010,189.9 1030,192.0 1050,193.4 1070,194.0 1090,193.7 1110,192.6 1130,190.8 1150,188.3 1170,185.5 1190,182.6" fill="none" stroke="#5b7fb8" stroke-width="1.6" opacity="0.39"/>
+  <circle cx="1050" cy="86" r="46" fill="#8ab4ff"/>
+  <text x="64" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#e6edf3">Anik <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="500">Kumar</tspan><tspan fill="#8ab4ff">.</tspan></text>
+  <text x="64" y="136" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" fill="#e6edf3">I build reliable backend systems and LLM features.</text>
+  <rect x="64" y="158" width="86" height="38" rx="10" fill="#151e2c" stroke="#263242"/><text x="107.0" y="184" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#8ab4ff">Java</text><rect x="164" y="158" width="60" height="38" rx="10" fill="#151e2c" stroke="#263242"/><text x="194.0" y="184" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#8ab4ff">TS</text><rect x="238" y="158" width="60" height="38" rx="10" fill="#151e2c" stroke="#263242"/><text x="268.0" y="184" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#8ab4ff">Py</text><rect x="312" y="158" width="112" height="38" rx="10" fill="#151e2c" stroke="#263242"/><text x="368.0" y="184" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#8ab4ff">Spring</text><rect x="438" y="158" width="86" height="38" rx="10" fill="#151e2c" stroke="#263242"/><text x="481.0" y="184" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#8ab4ff">Node</text>
+  <text x="64" y="292" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#8b949e">★ DSA problems solved across platforms</text>
+  <text x="62" y="362" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#e6edf3">650+</text>
+  <text x="330" y="330" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#3fb950">LeetCode Knight</text>
+  <text x="330" y="360" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">top 5% of contestants globally</text>
+  <polyline points="64,452 180,438 300,442 420,414 540,392 660,372 764,344" fill="none" stroke="#8ab4ff" stroke-width="3"/>
+  <circle cx="764" cy="344" r="7" fill="#8ab4ff"/>
+  <text x="64" y="486" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">Arrays · Trees · Graphs · Dynamic Programming</text>
+  <text x="64" y="548" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#e6edf3">Top projects</text>
+  <text x="764" y="548" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">Stack</text>
   
-  <circle cx="88" cy="381" r="7" fill="#58a6ff"/>
-  <text x="112" y="388" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#58a6ff">AI-SEO-Rank-Tracker-FullStack</text>
-  <text x="1136" y="388" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">TypeScript · live on Vercel</text>
-  <circle cx="88" cy="429" r="7" fill="#f0883e"/>
-  <text x="112" y="436" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#58a6ff">distributed-task-queue-system</text>
-  <text x="1136" y="436" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Java · Spring Boot · RabbitMQ</text>
-  <circle cx="88" cy="477" r="7" fill="#bc8cff"/>
-  <text x="112" y="484" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#58a6ff">AI-support-agent</text>
-  <text x="1136" y="484" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Python · RAG · evaluation-first</text>
-  <circle cx="88" cy="525" r="7" fill="#3fb950"/>
-  <text x="112" y="532" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#58a6ff">township-app</text>
-  <text x="1136" y="532" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Java · Spring Boot · PostgreSQL</text>
-  <line x1="64" y1="564" x2="1136" y2="564" stroke="#30363d"/>
+  <rect x="64" y="576" width="30" height="30" rx="8" fill="#151e2c" stroke="#263242"/>
+  <text x="79" y="597" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#3fb950">▣</text>
+  <text x="112" y="600" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">AI SEO Rank Tracker</text>
+  <text x="764" y="600" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">TypeScript · live</text>
+  <line x1="64" y1="618" x2="764" y2="618" stroke="#263242"/>
+  <rect x="64" y="630" width="30" height="30" rx="8" fill="#151e2c" stroke="#263242"/>
+  <text x="79" y="651" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#3fb950">▣</text>
+  <text x="112" y="654" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">Distributed Task Queue</text>
+  <text x="764" y="654" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Java · RabbitMQ</text>
+  <line x1="64" y1="672" x2="764" y2="672" stroke="#263242"/>
+  <rect x="64" y="684" width="30" height="30" rx="8" fill="#151e2c" stroke="#263242"/>
+  <text x="79" y="705" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#3fb950">▣</text>
+  <text x="112" y="708" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">AI Support Agent</text>
+  <text x="764" y="708" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Python · RAG</text>
+  <line x1="64" y1="726" x2="764" y2="726" stroke="#263242"/>
+  <rect x="64" y="738" width="30" height="30" rx="8" fill="#151e2c" stroke="#263242"/>
+  <text x="79" y="759" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#3fb950">▣</text>
+  <text x="112" y="762" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">Township App</text>
+  <text x="764" y="762" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Java · PostgreSQL</text>
+  <line x1="64" y1="780" x2="764" y2="780" stroke="#263242"/>
+  <rect x="64" y="792" width="30" height="30" rx="8" fill="#151e2c" stroke="#263242"/>
+  <text x="79" y="813" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#3fb950">▣</text>
+  <text x="112" y="816" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">IssueFlow</text>
+  <text x="764" y="816" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">JavaScript · MERN</text>
+  <line x1="64" y1="834" x2="764" y2="834" stroke="#263242"/>
+  <rect x="800" y="262" width="336" height="560" rx="18" fill="#151e2c" stroke="#263242"/>
+  <text x="832" y="314" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#e6edf3">Highlights</text>
+  <text x="832" y="378" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#8ab4ff">Top 5%</text>
+  <text x="832" y="408" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">LeetCode Knight, globally</text>
+  <text x="832" y="472" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#8ab4ff">2×</text>
+  <text x="832" y="502" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">JEE Advanced qualified</text>
+  <line x1="832" y1="536" x2="1104" y2="536" stroke="#263242"/>
+  <text x="832" y="580" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Public repositories</text>
+  <text x="1104" y="580" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#e6edf3">21</text>
+  <text x="832" y="622" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">SWE internships</text>
+  <text x="1104" y="622" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#e6edf3">2</text>
+  <text x="832" y="664" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Contributions, last year</text>
+  <text x="1104" y="664" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#e6edf3">486</text>
+  <text x="832" y="722" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#e6edf3">Currently</text>
+  <text x="832" y="756" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">Final year, IIIT Ranchi ’27</text>
+  <text x="832" y="788" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#3fb950">Open to SDE intern roles</text>
+  <text x="64" y="902" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#e6edf3">Experience &amp; stack</text>
+  <text x="64" y="940" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#8b949e">Internships &amp; education</text>
+  <text x="640" y="940" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#8b949e">Core stack</text>
+  
+  <circle cx="106" cy="986" r="30" fill="#151e2c" stroke="#263242"/>
+  <text x="106" y="994" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#8ab4ff">M</text>
+  <text x="106" y="1042" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">Maasi</text>
+  <circle cx="256" cy="986" r="30" fill="#151e2c" stroke="#263242"/>
+  <text x="256" y="994" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#8ab4ff">S</text>
+  <text x="256" y="1042" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">Sanvro</text>
+  <circle cx="406" cy="986" r="30" fill="#151e2c" stroke="#263242"/>
+  <text x="406" y="994" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#8ab4ff">IIIT</text>
+  <text x="406" y="1042" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">IIIT Ranchi</text>
+  
+  <circle cx="682" cy="986" r="30" fill="#151e2c" stroke="#263242"/>
+  <text x="682" y="994" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#8ab4ff">Sp</text>
+  <text x="682" y="1042" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">Spring Boot</text>
+  <circle cx="832" cy="986" r="30" fill="#151e2c" stroke="#263242"/>
+  <text x="832" y="994" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#8ab4ff">N</text>
+  <text x="832" y="1042" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">Node.js</text>
+  <circle cx="982" cy="986" r="30" fill="#151e2c" stroke="#263242"/>
+  <text x="982" y="994" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#8ab4ff">R</text>
+  <text x="982" y="1042" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">React</text>
 </svg>
