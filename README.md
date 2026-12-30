@@ -1,160 +1,75 @@
 <div align="center">
-<!-- <img src="assets/portrait.svg" width="230" alt="Anik Kumar"> -->
-<h1>Hi 👋, I'm Anik Kumar</h1>
-<h3>Software Developer | Java & Spring Boot | MERN Stack</h3>
-<a href="https://www.linkedin.com/in/anik-kumar-6a8397287/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:anik.kumar.iiitr@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/anik-ug">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=anik-ug&style=flat-square&color=39d353&label=Profile+Views" alt="Profile Views" />
+
+# Anik Kumar
+
+**Software Engineer — Backend & Full-Stack · Java / Spring Boot · Node.js · LLM Systems**
+
+[LinkedIn](https://www.linkedin.com/in/anik-kumar-ak1/) · [Email](mailto:anik.kumar.iiitr@gmail.com) · [Codolio](https://codolio.com/profile/lupin) · [Résumé](https://drive.google.com/file/d/1vtH9R9LC8cq1KcBy3f4uy-tvN2Sq797k/view?usp=sharing) · [Repositories](https://github.com/anik-ug?tab=repositories)
+
 </div>
 
-⸻
+Final-year B.Tech student at **IIIT Ranchi** (2027) with two software engineering internships. I build REST APIs, third-party integrations, and LLM-powered features with reliability built in — retries, dead-letter queues, idempotency, and automated tests.
 
-👨‍💻 About Me
+Currently open to **SDE intern roles**. I can intern full-time during my final semester, start immediately, and relocate anywhere in India.
 
-Anik Kumar
-Software Developer | Backend & Full Stack Engineer
+## Selected work
 
-* 🎓 Final-year B.Tech student at IIIT Ranchi
-* 💻 Primary tech stacks: Java & Spring Boot and the MERN Stack
-* 🚀 Building scalable backend systems, REST APIs, and full-stack web applications
-* 🧠 Solved 600+ DSA problems across LeetCode and GeeksforGeeks
-* 🌱 Currently exploring Microservices, System Design, Docker, Kubernetes, and Cloud
-* 💡 Interested in Backend Engineering, Distributed Systems, and Scalable Software Architecture
+- **[AI SEO Rank Tracker](https://github.com/anik-ug/AI-SEO-Rank-Tracker-FullStack)** · [Live demo](https://ai-seo-rank-tracker-full-stack.vercel.app/)
+  Full-stack SEO audit and rank-tracking platform — React 19 + TypeScript, Express, MongoDB, Gemini-powered insights, JWT auth, per-user analysis history, and scheduled rank checks via Node Cron.
 
-⸻
+- **[Distributed Task Queue System](https://github.com/anik-ug/distributed-task-queue-system)**
+  Production-style asynchronous Producer–Worker system on RabbitMQ — Java, Spring Boot, MySQL, Docker Compose. Backoff retries, dead-letter queues, idempotency, priority queues, rate limiting, and horizontal worker scaling.
 
-🛠 Tech Stack
+- **[AI Customer Support Agent](https://github.com/anik-ug/AI-support-agent)**
+  Evaluation-first RAG support agent over a 493 MB Twitter support dataset — conversation reconstruction, intent classification, embedding-based retrieval of past resolutions, and grounded LLM replies. A rule-based guardrail decides `AUTO_HANDLE` vs `ESCALATE` with an explicit reason, backed by a golden test set and pytest coverage.
 
-Languages
+- **[Township App](https://github.com/anik-ug/township-app)**
+  Gated-community resident platform — Spring Boot (Java 17) REST API with JWT auth, PostgreSQL + Flyway migrations, and a Vite frontend covering helpdesk, billing, and committee workflows. Dockerized backend on Render, frontend on Vercel.
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,python,c,cpp" />
-</p>
+## Experience
 
-Java & Backend Development
+**Software Engineer Intern — Maasi** *(formerly Urban Parents Club)* · Apr 2026 – Sep 2026
+Migrated core application data from Firebase to PostgreSQL and re-engineered the Node.js API and service layers on the new relational schema. Built a facial-recognition attendance workflow with securely stored face embeddings, geospatial indexing for location queries, and supported an AWS EC2 deployment of the Horilla HRMS.
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,postgres,mongodb,mysql" />
-</p>
+**Software Engineer Intern — Sanvro** · Jun 2025 – Aug 2025
+Engineered 10+ REST APIs across 3+ backend modules (Java, Spring Boot) for **Livconnect.ai**, an AI healthcare platform deployed across institutions in India — appointment booking, onboarding, post-visit reminders, and treatment tracking, with validation, authentication, and centralized exception handling.
 
-MERN Stack & Frontend
+## Stack
 
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,html,css,tailwind" />
-</p>
-
-DevOps & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,github,linux,nginx,postman,idea,vscode" />
-</p>
-
-⸻
-
-📊 GitHub Activity
+I work mainly with **Java, Spring Boot, Node.js, TypeScript, Python, PostgreSQL, MySQL, MongoDB, RabbitMQ, React, and Docker**, and build LLM features with the OpenAI/Gemini APIs, embeddings, and RAG.
 
 <div align="center">
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=anik-ug&show_icons=true&theme=github_dark-blue&hide_border=true" height="165" alt="GitHub Stats" />
-<!-- <img src="https://github-readme-stats.vercel.app/api?username=anik-ug&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165" alt="GitHub Stats" /> -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=anik-ug&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub Streak" />
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=anik-ug&layout=compact&theme=github_dark-blue&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,js,nodejs,express,react,python,postgres,mysql,mongodb,rabbitmq,docker,aws,git,linux" alt="Tech stack" />
 </div>
 
-⸻
+## Problem solving
 
-🚀 Featured Projects
+- **LeetCode Knight** — top 5% of contestants globally
+- **650+ DSA problems** solved across LeetCode and GeeksforGeeks
+- Qualified JEE Advanced twice; top 5% nationwide in JEE Main
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Currently exploring
 
-🏥 Patient Management Application
+Microservices, system design (LLD + HLD), Kubernetes, and cloud architecture.
 
-A backend healthcare management system for managing patients, appointments, and medical records.
-
-Tech Stack
-
-Java Spring Boot JPA MySQL REST APIs
-
-🔗 View Repository
-
-</td>
-<td width="50%" valign="top">
-
-💻 Java & Spring Boot Projects
-
-Backend applications focused on REST APIs, authentication, database design, clean architecture, and scalable services.
-
-Tech Stack
-
-Java Spring Boot Hibernate JWT PostgreSQL
-
-🔗 View Projects
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-🌐 MERN Stack Applications
-
-End-to-end web applications built with modern frontend and backend technologies.
-
-Tech Stack
-
-MongoDB Express.js React.js Node.js
-
-🔗 View Projects
-
-</td>
-<td width="50%" valign="top">
-
-🧠 Data Structures & Algorithms
-
-Solved 600+ problems across LeetCode and GeeksforGeeks, covering core data structures and algorithms.
-
-Focus Areas
-
-Arrays Trees Graphs Dynamic Programming Algorithms
-
-</td>
-</tr>
-</table>
-
-⸻
-
-🐍 Contribution Graph
+<!--
+Optional: contribution snake. First add .github/workflows/snake.yml
+(provided alongside this README), run it once from the Actions tab,
+then delete this comment wrapper to enable the graph below.
 
 <div align="center">
-<picture>
-<source
-media="(prefers-color-scheme: dark)"
-srcset="https://raw.githubusercontent.com/anik-ug/anik-ug/output/snake-dark.svg"
-/>
-<source
-media="(prefers-color-scheme: light)"
-srcset="https://raw.githubusercontent.com/anik-ug/anik-ug/output/snake.svg"
-/>
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anik-ug/anik-ug/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anik-ug/anik-ug/output/snake.svg" />
+    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/anik-ug/anik-ug/output/snake.svg" />
+  </picture>
 </div>
-
-⸻
+-->
 
 <div align="center">
 
-💭 Developer Mindset
+*First, solve the problem. Then, write the clean solution.*
 
-“First, solve the problem. Then, write the clean solution.”
-
-<br>
-
-Build • Learn • Debug • Repeat 🚀
+**Build · Learn · Debug · Repeat**
 
 </div>
