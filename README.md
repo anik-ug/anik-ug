@@ -21,3 +21,11 @@ I work with Java, Spring Boot, Node.js, TypeScript, Python, PostgreSQL, MySQL, M
 **Problem solving** · LeetCode Knight (top 5% globally) · 650+ DSA problems across LeetCode and GeeksforGeeks · JEE Advanced qualified twice
 
 **Currently** · Exploring microservices, system design (LLD + HLD), Kubernetes, and cloud. Open to SDE intern roles — full-time in my final semester, immediate start, ready to relocate anywhere in India.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anik-ug/anik-ug/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anik-ug/anik-ug/output/snake.svg" />
+    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/anik-ug/anik-ug/output/snake.svg" />
+  </picture>
+</p>
